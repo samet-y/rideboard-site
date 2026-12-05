@@ -22,7 +22,7 @@
 <section id="tr">
 <span class="tag">Türkçe</span>
 <h2>Gizlilik Politikası</h2>
-<p class="dim">Yürürlük tarihi: 10 Kasım 2026 (güncelleme 27 Kasım 2026: arka planda sürüş kaydı, isteğe bağlı destek ödemeleri ve herkese açık sesli kanallar)</p>
+<p class="dim">Yürürlük tarihi: 10 Kasım 2026 (güncelleme 6 Aralık 2026: göstergeye saat gönderimi, uygulama içinden sesli sohbet verisi silme; 27 Kasım 2026: arka planda sürüş kaydı, isteğe bağlı destek ödemeleri ve herkese açık sesli kanallar)</p>
 
 <p>Rideboard, Bluetooth göstergeli motosikletlerin Bluetooth üzerinden yayınladığı verileri
 okuyup telefonda gösterge olarak gösteren ücretsiz bir uygulamadır. Bu metin
@@ -44,7 +44,7 @@ Korunması Kanunu (KVKK) kapsamında aydınlatma amacıyla açıklar.</p>
   servislerine gönderilir.</li>
   <li>Grup sesli sohbette sesiniz Türkiye'deki sunucumuz üzerinden yalnızca
   odadakilere canlı iletilir; <strong>kaydedilmez</strong>.</li>
-  <li>Uygulama motosiklete hiçbir veri yazmaz; yalnızca okur.</li>
+  <li>Uygulama motosikletin verisini yalnızca okur. Gönderdiği tek şey, üreticinin kendi uygulaması gibi göstergenin navigasyon sayfasına yol tarifi ve göstergenin saatidir.</li>
 </ul>
 </div>
 
@@ -66,6 +66,11 @@ Telefon yedeğiniz (iCloud / Google) açıksa yedeğe dahil olabilir.</p>
   izni verilmişse, her sürüşte gidilen yol (GPS noktaları) ile başlangıç ve bitiş
   yerinin adı. Bir sürüşü silince rotası da silinir. Ayarlar'dan rota kaydını
   kapatabilir ya da tüm rotaları silebilirsiniz.</li>
+  <li><strong>Park yeri:</strong> Kontağı kapattığınızda (motorla bağlantı
+  kopunca) telefonun son konumu "Motorum nerede" için saklanır; yalnızca son
+  park yeri tutulur ve uygulama içinden silebilirsiniz. Yürüyerek yol tarifi
+  istediğinizde bu konum telefonun harita uygulamasına (Apple Haritalar ya da
+  Google Maps) verilir.</li>
   <li><strong>Akü ve yakıt geçmişi, ayarlar.</strong></li>
 </ul>
 <p>Bu veriler, siz paylaş butonuyla bir dosyayı göndermediğiniz sürece
@@ -97,8 +102,25 @@ konum iznini vermeyebilirsiniz; uygulamanın geri kalanı çalışmaya devam
 eder.</p>
 
 <h3>Bluetooth</h3>
-<p>Bluetooth yalnızca motosikletinizin gösterge modülüne bağlanıp verilerini
-okumak için kullanılır. Uygulama motora hiçbir komut ya da veri göndermez.</p>
+<p>Bluetooth motosikletinizin gösterge modülüne bağlanıp verilerini okumak
+için kullanılır. Navigasyon sürerken göstergenin navigasyon sayfasına yalnızca
+sıradaki dönüş, mesafesi, yol adı, kalan yol ve varış saati, bağlanınca da
+göstergenin saatini ayarlamak için telefonun saati gönderilir; motora başka
+hiçbir komut ya da veri gönderilmez.</p>
+
+<h3>Gösterge navigasyonu</h3>
+<ul>
+  <li><strong>Android:</strong> İzin verirseniz (Ayarlar → Bildirim erişimi)
+  uygulama yalnızca Google Maps'in navigasyon bildirimini okur ve sıradaki
+  dönüşü göstergeye iletir. Başka hiçbir uygulamanın bildirimi okunmaz; bu
+  bilgi saklanmaz ve telefondan dışarı gönderilmez. İzni dilediğiniz an
+  telefon ayarlarından kaldırabilirsiniz.</li>
+  <li><strong>iPhone:</strong> Hedef aradığınızda arama metni, rota
+  istediğinizde ise başlangıç konumunuz ve hedef, rota hesaplanması için
+  Apple'a (Apple Haritalar) gönderilir; bu işlem
+  <a href="https://www.apple.com/legal/privacy/">Apple'ın gizlilik
+  politikasına</a> tabidir. Rideboard aramaları ve rotaları saklamaz.</li>
+</ul>
 
 <h3>Grup sesli sohbet (isteğe bağlı)</h3>
 <p>Grup sekmesini kullanmazsanız bu bölümdeki verilerin hiçbiri oluşmaz.
@@ -167,7 +189,7 @@ hatırlar (teşekkür rozeti için). Destek hiçbir özelliği açmaz ya da kili
 
 <h3>Haklarınız</h3>
 <p>KVKK'nın 11. maddesi kapsamındaki haklarınız (bilgi talep etme, düzeltme,
-silme vb.) için <a href="mailto:hello@rideboardapp.com">hello@rideboardapp.com</a> adresine yazabilirsiniz. Grup sesli sohbet verilerinizin silinmesini nasıl isteyeceğiniz <a href="delete-data.html">Veri silme talebi</a> sayfasında anlatılır. Grup sesli sohbet dışındaki verileriniz
+silme vb.) için <a href="mailto:hello@rideboardapp.com">hello@rideboardapp.com</a> adresine yazabilirsiniz. Grup sesli sohbet verilerinizi uygulamada Grup sekmesinin en altındaki <strong>Sesli sohbet verilerimi sil</strong> düğmesiyle hemen silebilirsiniz; e-postayla nasıl isteyeceğiniz <a href="delete-data.html">Veri silme talebi</a> sayfasında anlatılır. Grup sesli sohbet dışındaki verileriniz
 cihazınızda tutulduğu için çoğunu uygulamadan ya da uygulamayı silerek kendiniz
 silebilirsiniz.</p>
 
@@ -183,7 +205,7 @@ bağlantılı değildir.</p>
 <section id="en" class="lang">
 <span class="tag">English</span>
 <h2>Privacy Policy</h2>
-<p class="dim">Effective date: 10 November 2026 (updated 27 November 2026: background ride recording, optional support payments and public voice channels)</p>
+<p class="dim">Effective date: 10 November 2026 (updated 6 December 2026: dashboard clock, deleting voice chat data in the app; 27 November 2026: background ride recording, optional support payments and public voice channels)</p>
 
 <p>Rideboard is a free app that reads the data motorcycles with a Bluetooth dashboard broadcast over
 Bluetooth and shows it on your phone as a dashboard. This policy explains what
@@ -204,7 +226,7 @@ data the app uses and how.</p>
   to weather services.</li>
   <li>In group voice chat your voice is sent live, through our server in
   Turkey, only to the people in the room; it is <strong>not recorded</strong>.</li>
-  <li>The app never writes anything to the motorcycle; it only reads.</li>
+  <li>The app only reads the motorcycle's data. The only things it sends are turn-by-turn directions to the dashboard's navigation page and the dashboard clock, like the manufacturer's own app.</li>
 </ul>
 </div>
 
@@ -227,6 +249,11 @@ app. It may be included in your phone backup (iCloud / Google) if enabled.</p>
   screen is locked) and location permission is granted, the path of each ride (GPS points) and the names of
   its start and end places. Deleting a ride deletes its route. You can turn
   route recording off or delete all routes in Settings.</li>
+  <li><strong>Parking spot:</strong> when you switch the bike off (the
+  connection to it drops), the phone's last location is kept for "Where's my
+  bike"; only the latest spot is kept and you can delete it in the app. When you
+  ask for walking directions, this location is handed to the phone's maps app
+  (Apple Maps or Google Maps).</li>
   <li><strong>Battery and fuel history, settings.</strong></li>
 </ul>
 <p>This data does not leave your device unless you send a file with the share
@@ -257,8 +284,25 @@ in Settings or not grant location permission; the rest of the app keeps
 working.</p>
 
 <h3>Bluetooth</h3>
-<p>Bluetooth is used only to connect to your motorcycle's dashboard module and
-read its data. The app never sends any command or data to the motorcycle.</p>
+<p>Bluetooth is used to connect to your motorcycle's dashboard module and read
+its data. While navigating, only the next turn, its distance, the road name, the
+remaining distance and the arrival time are sent to the dashboard's navigation
+page, and on connecting the phone's time to set the dashboard clock; no other
+command or data is ever sent to the motorcycle.</p>
+
+<h3>Dashboard navigation</h3>
+<ul>
+  <li><strong>Android:</strong> if you allow it (Settings → Notification
+  access), the app reads only Google Maps' navigation notification and passes
+  the next turn to the dashboard. No other app's notifications are read; this
+  information is not stored and does not leave the phone. You can withdraw the
+  permission at any time in the phone settings.</li>
+  <li><strong>iPhone:</strong> when you search for a destination the search
+  text, and when you ask for a route your starting location and the
+  destination, are sent to Apple (Apple Maps) to calculate the route, under
+  <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.
+  Rideboard does not keep searches or routes.</li>
+</ul>
 
 <h3>Group voice chat (optional)</h3>
 <p>If you do not use the Group tab, none of the data in this section is
@@ -327,7 +371,7 @@ tip does not unlock or lock any feature.</p>
 
 <h3>Your rights</h3>
 <p>To exercise your rights (access, correction, deletion, etc.) contact us by
-email <a href="mailto:hello@rideboardapp.com">hello@rideboardapp.com</a>. How to have your group voice chat data deleted is explained on the <a href="delete-data.html">Data deletion request</a> page.
+email <a href="mailto:hello@rideboardapp.com">hello@rideboardapp.com</a>. You can delete your group voice chat data at once in the app with <strong>Delete my voice chat data</strong> at the bottom of the Group tab; how to ask for it by email is explained on the <a href="delete-data.html">Data deletion request</a> page.
 Apart from group voice chat, your data is kept on your device, so you can delete most
 of it yourself in the app or by deleting the app.</p>
 
