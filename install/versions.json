@@ -1,0 +1,20 @@
+[
+  {
+    "build": "1060",
+    "version": "1.4.0",
+    "bundle": "com.samety.rideboard",
+    "date": "2026-12-13",
+    "branch": "camera-plates",
+    "label": "Test",
+    "note": "Ön kamera kaydı uygulama açılınca başlar ve arka planda sürer; olay işaretleme ve plaka okuma."
+  },
+  {
+    "build": "1057",
+    "version": "1.4.0",
+    "bundle": "com.samety.rideboard",
+    "date": "2026-12-07",
+    "branch": "main",
+    "label": "App Store adayı",
+    "note": "App Store'a gönderilen 1.4.0 (9) ile aynı kod. Kamera kaydı ve plaka okuma yok."
+  }
+]
