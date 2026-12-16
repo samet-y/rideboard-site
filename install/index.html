@@ -57,7 +57,7 @@
         if (v.note) info.append(el('div', 'note', v.note));
         const a = el('a', 'btn', 'Kur');
         a.href = 'itms-services://?action=download-manifest&url=' +
-          encodeURIComponent(base + 'v/' + v.build + '/manifest.plist');
+          base + 'v/' + encodeURIComponent(v.build) + '/manifest.plist';
         card.append(info, a);
         list.append(card);
       });
