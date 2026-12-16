@@ -1,5 +1,14 @@
 [
   {
+    "build": "1062",
+    "version": "1.4.0",
+    "bundle": "com.samety.rideboard",
+    "date": "2026-12-16",
+    "branch": "main",
+    "label": "App Store adayı",
+    "note": "Apple videosu için: arka planda canlı veri bildirimi (hız, devir, akü, göstergeye giden yön). App Store build 10 ile aynı kod."
+  },
+  {
     "build": "1060",
     "version": "1.4.0",
     "bundle": "com.samety.rideboard",
@@ -14,7 +23,7 @@
     "bundle": "com.samety.rideboard",
     "date": "2026-12-07",
     "branch": "main",
-    "label": "App Store adayı",
-    "note": "App Store'a gönderilen 1.4.0 (9) ile aynı kod. Kamera kaydı ve plaka okuma yok."
+    "label": "Eski",
+    "note": "App Store'a gönderilen 1.4.0 (9) ile aynı kod; canlı veri bildirimi yok."
   }
 ]
